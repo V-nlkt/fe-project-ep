@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<div class="logo-wrap">
+    <img src="images/logo.png" alt="Logo">
+    <span class="shine-layer"></span>
+</div>
+
+
+<div class="container">
+    <h2>ĐĂNG NHẬP</h2>
+    <p class="desc">Vui lòng nhập thông tin để tiếp tục</p>
+
+    <div class="input-box">
+        <input id="loginUser" type="text" placeholder="Nhập sđt hoặc email">
+        <span class="icon">👤</span>
+    </div>
+
+    <div class="input-box">
+        <input id="loginPass" type="password" placeholder="Nhập mật khẩu">
+        <span class="icon">🔑</span>
+    </div>
+
+    <div class="btn-group">
+        <button class="btn dark" onclick="login()">Đăng nhập</button>
+        <button class="btn outline" onclick="location.href='register.html'">Đăng ký</button>
+    </div>
+
+    <a href="forgot.html" class="forgot">Quên mật khẩu ?</a>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
